@@ -2,9 +2,9 @@
     "homepage": "https://github.com/astral-sh/uv",
     "description": "An extremely fast Python package installer and resolver, written in Rust.",
     "license": "MIT OR Apache-2.0",
-    "version": "0.13.17",
-    "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-pc-windows-msvc.zip",
-    "hash": "36f0b1614657755db8782842a627bc56f293a6275cfc5d14fa2d62b215646a55",
+    "version": "0.14.0",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
+    "hash": "4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f",
     "bin": "uv.exe",
     "checkver": "github",
     "autoupdate": {
