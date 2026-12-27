@@ -9,3 +9,7 @@ apt-get or homebrew. You can add this bucket to scoop using
 ```
 scoop bucket add enk https://github.com/pfmoore/scoop-enk
 ```
+
+### Acknowledgements
+
+ChordPro recipe from https://github.com/milnak/scoop-bucket
