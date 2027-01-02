@@ -2,9 +2,9 @@
     "homepage": "https://github.com/pfmoore/builder-monaco",
     "description": "Monaco allows you to produce answers to some problems that involve random effects, such as are produced by dice or cards.",
     "license": "All rights reserved",
-    "version": "2.60",
-    "url": "https://github.com/pfmoore/builder-monaco/releases/download/2.60/monaco-windows-2.60.zip",
-    "hash": "c1a343741fefe126f47b2efa3044978a3de6c9944b4ecb7a5acdc81c8341b892",
+    "version": "2.61",
+    "url": "https://github.com/pfmoore/builder-monaco/releases/download/2.61/monaco-windows-2.61.zip",
+    "hash": "5c5209a7f8135f6967ec02b6963ec63edc372554f00390d8bbb68e40dc5d6dd0",
     "bin": "monaco.exe",
     "checkver": "github",
     "autoupdate": {
